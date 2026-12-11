@@ -373,3 +373,65 @@ html[lang=th] .page-hero h1{font-size:clamp(40px,5vw,72px);line-height:1.3}
 @media(min-width:1700px){.rituals .ritual-image{aspect-ratio:4/5}}
 @media(max-width:900px){.rituals-section{padding:65px 3%}.rituals{gap:16px}.rituals h3{font-size:20px}.rituals p{font-size:12px}.rituals .ritual-image span{left:10px;bottom:12px;padding:5px 9px}}
 @media(max-width:700px){.rituals-section{padding:60px 5%}.rituals{grid-template-columns:1fr;gap:38px}.rituals .ritual-image{aspect-ratio:3/4;max-height:none}.rituals h3{font-size:26px}.rituals p{font-size:13px;max-width:none}.rituals-section .section-heading>p{max-width:none}}
+
+/* Floating navigation, scroll feedback and coordinated page entrances. */
+body[data-page] header{
+ position:fixed;top:0;left:0;right:0;width:auto;transform:translateY(0);
+ transition:top .4s ease,left .4s ease,right .4s ease,height .4s ease,padding .4s ease,background .4s ease,box-shadow .4s ease,border-radius .4s ease;
+}
+body[data-page] header.is-scrolled{
+ top:12px;left:24px;right:24px;height:78px;padding:0 24px;border-radius:28px;
+ background:linear-gradient(135deg,rgba(251,247,240,.89),rgba(239,229,215,.78));
+ -webkit-backdrop-filter:blur(26px) saturate(155%);backdrop-filter:blur(26px) saturate(155%);
+ border:1px solid rgba(255,255,255,.8);box-shadow:0 12px 40px rgba(64,45,28,.12),inset 0 1px 0 #fff;
+}
+body[data-page] header.is-scrolled>.logo{color:var(--ink);text-shadow:none}
+body[data-page] header.is-scrolled nav{background:rgba(209,185,157,.27);border-color:#ffffffb3}
+body[data-page] header.is-scrolled nav a{color:#63503e;text-shadow:none}
+body[data-page] header.is-scrolled nav a[aria-current]{color:#4f3624;background:linear-gradient(145deg,#fff,#ffffffa6)}
+body[data-page] header:after{content:'';position:absolute;left:28px;right:28px;bottom:0;height:2px;background:#a98b6d;transform:scaleX(var(--reading-progress,0));transform-origin:left;border-radius:2px;opacity:0;transition:opacity .3s;pointer-events:none}
+body[data-page] header.is-scrolled:after{opacity:.65}
+body[data-page] header nav a{transition:background .25s,color .25s,box-shadow .25s,transform .25s}
+body[data-page] header nav a:hover{transform:translateY(-1px)}
+.logo{transition:color .3s,opacity .3s}
+.logo:hover{opacity:.8}
+.motion-item{opacity:0;transform:translate3d(0,28px,0);transition:opacity .8s ease var(--motion-delay,0ms),transform .9s cubic-bezier(.2,.65,.3,1) var(--motion-delay,0ms)}
+.motion-media{transform:translate3d(0,35px,0) scale(.975)}
+.motion-item.motion-visible{opacity:1;transform:translate3d(0,0,0) scale(1)}
+.rituals article .ritual-image{transition:box-shadow .35s,transform .5s}
+.rituals article:hover .ritual-image{transform:translateY(-5px);box-shadow:0 20px 45px #4934221c}
+.rituals article .ritual-image img{transition:transform .8s cubic-bezier(.2,.65,.3,1)}
+.rituals article:hover .ritual-image img{transform:scale(1.045)}
+.story-photo{transition:box-shadow .5s,filter .5s}
+.story-photo:hover{box-shadow:0 20px 60px #49342221;filter:brightness(1.025)}
+.text-link,.social-icon{transition:transform .25s,background .25s,box-shadow .25s}
+.text-link:hover{transform:translateY(-2px);box-shadow:0 8px 22px #49342215}
+.wait-form input,.wait-form select,.wait-form textarea{transition:background .25s,border-color .25s,box-shadow .25s}
+.wait-form input:focus,.wait-form select:focus,.wait-form textarea:focus{box-shadow:0 0 0 4px #b99c7e1a}
+#discover,#join,#meet-botan{scroll-margin-top:115px}
+@media(max-width:700px){
+ body[data-page] header.is-scrolled{top:8px;left:10px;right:10px;height:auto;padding:14px 15px 10px;border-radius:24px;gap:10px}
+ body[data-page] header.is-scrolled .logo{font-size:21px}
+ body[data-page] header.is-scrolled nav{padding:3px}
+ body[data-page] header.is-scrolled nav a{min-height:36px;padding:8px}
+ body[data-page] header.is-scrolled .languages button{min-height:30px;min-width:30px}
+ body[data-page] header.is-scrolled:after{left:25px;right:25px}
+ .motion-item{transform:translate3d(0,20px,0)}
+ #discover,#join,#meet-botan{scroll-margin-top:155px}
+}
+@media(prefers-reduced-motion:reduce){
+ .motion-item,.motion-media{opacity:1;transform:none;transition:none}
+ body[data-page] header,body[data-page] header nav a,.rituals article .ritual-image,.rituals article .ritual-image img,.story-photo,.text-link,.social-icon{transition:none}
+ .rituals article:hover .ritual-image,.rituals article:hover .ritual-image img,.text-link:hover,body[data-page] header nav a:hover{transform:none}
+}
+@media(prefers-reduced-transparency:reduce){body[data-page] header.is-scrolled{background:#f5eee5;-webkit-backdrop-filter:none;backdrop-filter:none}}
+
+/* Closing homepage portrait spread, following the waitlist invitation. */
+.home-founder{padding:60px 4%;grid-template-columns:1fr 1fr;gap:10%;background:var(--olive);align-items:center}
+.home-founder .botan-portrait{height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center 25%;border-radius:12px}
+.home-founder h2{font-size:clamp(34px,3.6vw,58px);line-height:1.17;margin:25px 0 32px}
+.home-founder p{font-size:13px;line-height:1.9}
+.home-founder .signature{font-size:28px;margin:24px 0}
+.home-founder .text-link{padding:13px 22px}
+@media(max-width:900px){.home-founder{gap:6%}.home-founder h2{font-size:36px}.home-founder .botan-portrait{aspect-ratio:3/4}}
+@media(max-width:700px){.home-founder{grid-template-columns:1fr;padding:50px 5%;gap:36px}.home-founder .botan-portrait{aspect-ratio:4/5}.home-founder h2{font-size:36px;margin:22px 0 26px}}
