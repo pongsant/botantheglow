@@ -355,3 +355,21 @@ html[lang=th] .page-hero h1{font-size:clamp(40px,5vw,72px);line-height:1.3}
 @media(max-width:380px){body[data-page] header .logo{font-size:21px}.page-hero h1{font-size:42px}}
 @media(prefers-reduced-motion:reduce){.reveal-section{opacity:1;transform:none;transition:none}.page-hero .button,.page-hero .button:after{animation:none}.page-hero .button:after{display:none}}
 @media(prefers-reduced-transparency:reduce){.wait-form,.plan{background:#f5eee5;backdrop-filter:none;-webkit-backdrop-filter:none}}
+
+.ritual-video{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+
+/* Larger, aligned Skin / Body / Soul media panels. */
+.rituals-section{padding:85px 3.5% 95px}
+.rituals-section .section-heading{margin-bottom:40px;align-items:end}
+.rituals-section .section-heading>p{max-width:330px}
+.rituals{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start}
+.rituals article,.rituals article:nth-child(2),.rituals article:nth-child(3){padding-top:0;min-width:0}
+.rituals .ritual-image{height:auto;aspect-ratio:3/4;margin-bottom:25px;border-radius:12px}
+.rituals .ritual-image img,.rituals .ritual-video{display:block;width:100%;height:100%;object-fit:cover}
+.rituals article:last-child .ritual-image img{object-position:center 40%}
+.rituals h3{font-size:clamp(20px,1.8vw,29px);line-height:1.3;margin-bottom:12px}
+.rituals p{font-size:13px;line-height:1.8;max-width:430px}
+.rituals .ritual-image span{left:18px;bottom:18px;padding:7px 12px}
+@media(min-width:1700px){.rituals .ritual-image{aspect-ratio:4/5}}
+@media(max-width:900px){.rituals-section{padding:65px 3%}.rituals{gap:16px}.rituals h3{font-size:20px}.rituals p{font-size:12px}.rituals .ritual-image span{left:10px;bottom:12px;padding:5px 9px}}
+@media(max-width:700px){.rituals-section{padding:60px 5%}.rituals{grid-template-columns:1fr;gap:38px}.rituals .ritual-image{aspect-ratio:3/4;max-height:none}.rituals h3{font-size:26px}.rituals p{font-size:13px;max-width:none}.rituals-section .section-heading>p{max-width:none}}
