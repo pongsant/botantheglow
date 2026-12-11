@@ -17,3 +17,7 @@ Before launch: host the site over HTTP/HTTPS, submit the form once, and click th
 Existing first-200-member benefits are retained from the source website.
 
 The original live Squarespace website has not been changed. Publish these files with any static web host when ready. Google Fonts supplies Montserrat and Noto Sans Thai, with system fallbacks.
+
+The homepage slideshow includes two photos (5 seconds each) and a silent 9-second MP4 trimmed from IMG_0967.MOV. Export verified at approximately 9 seconds with zero audio tracks. Video plays inline, resets on entry, and pauses in background tabs.
+
+Homepage video upgraded to original portrait 4K (2160 × 3840), using botan-care-video-4k.mp4. Export retains the silent nine-second clip.
