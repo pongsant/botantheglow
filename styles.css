@@ -206,3 +206,47 @@ header nav a[aria-current]:hover{background:#654832;color:#fff}
 .member-image img{display:block;width:100%;height:330px;object-fit:cover;object-position:center 35%}
 .member-image figcaption{font-size:10px;color:var(--muted);margin-top:11px}
 @media(max-width:700px){.waitlist-banner{margin:0 7% 45px}.waitlist-banner img{height:320px;object-position:40% center}.member-image img{height:340px}}
+
+/* Unified warm liquid-glass menu with a clear selected pill. */
+header nav{
+ padding:5px;gap:5px;border:1px solid rgba(255,255,255,.78);border-radius:999px;
+ background:linear-gradient(135deg,rgba(171,140,112,.43),rgba(203,180,153,.32) 55%,rgba(154,124,98,.35));
+ -webkit-backdrop-filter:blur(26px) saturate(150%);backdrop-filter:blur(26px) saturate(150%);
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.8),inset 0 -1px 0 rgba(255,255,255,.38),0 8px 28px rgba(82,59,38,.10);
+}
+header nav a{
+ display:flex;align-items:center;justify-content:center;min-height:42px;padding:11px 22px;
+ border:1px solid transparent;border-radius:999px;color:#49392c;font-weight:500;
+ transition:background .25s,color .25s,box-shadow .25s;
+}
+header nav a:hover{background:rgba(255,255,255,.2);color:#39291e}
+header nav a[aria-current],header nav a[aria-current]:hover{
+ color:#64452f;border:1px solid rgba(255,255,255,.95);
+ background:linear-gradient(145deg,rgba(255,255,255,.92),rgba(255,255,255,.5));
+ box-shadow:inset 0 1px 0 #fff,inset 0 -1px 0 rgba(255,255,255,.65),0 3px 12px rgba(95,69,45,.09);
+}
+@media(max-width:1000px){header nav a{padding:10px 15px}}
+@media(max-width:700px){
+ header nav,body[data-page=home] header nav{padding:5px;gap:3px}
+ header nav a{padding:10px 8px;min-height:42px}
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){header nav{background:#d8c6b2}header nav a[aria-current]{background:#f7f3ed}}
+@media(prefers-reduced-transparency:reduce){header nav{background:#d8c6b2}header nav a[aria-current]{background:#f7f3ed}}
+
+.story-photo.botan-portrait{object-position:center 28%;background:#fff}
+
+/* Minimal slideshow pagination dots. */
+.photo-select{bottom:64px;gap:4px;align-items:center}
+.photo-select button,.photo-select button[aria-pressed=true]{position:relative;display:flex;align-items:center;justify-content:center;width:36px;height:36px;padding:0;border:0;border-radius:50%;background:transparent;box-shadow:none;opacity:1;-webkit-backdrop-filter:none;backdrop-filter:none}
+.photo-select button:after{content:'';display:block;width:8px;height:8px;border:1px solid rgba(255,255,255,.85);border-radius:50%;background:rgba(255,255,255,.35);box-shadow:0 1px 5px rgba(0,0,0,.15);transition:background .25s,transform .25s}
+.photo-select button[aria-pressed=true]:after{background:#fff;transform:scale(1.3)}
+.photo-select button:hover:after{background:#fff}
+
+/* Our Story opens with Botan's personal introduction. */
+.founder-hero{background:var(--paper);min-height:calc(100svh - 100px);padding-top:45px;padding-bottom:65px;gap:10%;grid-template-columns:1fr 1fr}
+.founder-hero h1{font-size:clamp(40px,4.4vw,68px);line-height:1.15;font-weight:400;margin:28px 0 36px}
+.founder-hero p{font-size:13px;line-height:1.95}
+.founder-hero .botan-portrait{height:clamp(530px,69vw,760px);object-position:center 25%}
+.founder-hero .signature{margin-bottom:0}
+@media(max-width:1000px){.founder-hero{gap:7%}.founder-hero h1{font-size:43px}.founder-hero .botan-portrait{height:600px}}
+@media(max-width:700px){.founder-hero{grid-template-columns:1fr;min-height:0;padding-top:40px;gap:35px}.founder-hero h1{font-size:43px;margin:23px 0 28px}.founder-hero .botan-portrait{height:auto;aspect-ratio:2/3;object-fit:cover}.founder-hero p{font-size:12px}}
