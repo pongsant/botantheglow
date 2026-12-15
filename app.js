@@ -45,7 +45,7 @@ if(waitlistForm){
   }
   const thai=waitlistForm.elements.preferredLanguage.value==='Thai';
   waitlistForm.elements._autoresponse.value=thai
-   ?'ขอบคุณมาก ๆ ที่ลงชื่อรอกับ botanbeauty! รับคู่มือฟรี 5 เคล็ดลับผิวสวยแบบไทย ฉบับภาษาไทยได้ที่ https://theglow.me/assets/guides/skin-secrets-th.pdf — โบตั๋นจะแจ้งข่าวทางอีเมลเมื่อเปิดให้บริการ พร้อมอัปเดตและรายละเอียดการจอง แล้วพบกันเร็ว ๆ นี้นะคะ! ด้วยความใส่ใจ Botan | botanbeauty หากมีคำถาม ติดต่อ botanglow.skin@gmail.com'
+   ?'ขอบคุณมาก ๆ ที่ลงชื่อรอกับ botanbeauty! รับคู่มือฟรีทั้งสองเล่มฉบับภาษาไทย: คู่มือ 5 เคล็ดลับผิวสวยแบบไทย https://theglow.me/assets/guides/skin-secrets-th.pdf และคู่มือการออกกำลังกาย Botan Training Guide https://theglow.me/assets/guides/botan-training-th.pdf — โบตั๋นจะแจ้งข่าวทางอีเมลเมื่อเปิดให้บริการ พร้อมอัปเดตและรายละเอียดการจอง แล้วพบกันเร็ว ๆ นี้นะคะ! ด้วยความใส่ใจ Botan | botanbeauty หากมีคำถาม ติดต่อ botanglow.skin@gmail.com'
    :'Thank you so much for joining the botanbeauty waitlist! Your two free English guides are ready: 5 Thai Skin Secrets for Glowing Skin and the Botan Training Guide. Download your English guides: Skin guide: https://theglow.me/assets/guides/skin-secrets-en.pdf ; Botan Training Guide: https://theglow.me/assets/guides/botan-training-en.pdf — We’ll email you when we launch, with updates and booking details. See you soon! With care, Botan | botanbeauty. Questions? Email botanglow.skin@gmail.com.';
   status.textContent=lang==='th'?'กำลังไปยังขั้นตอนตรวจสอบความปลอดภัย กรุณาทำขั้นตอนถัดไปให้เสร็จเพื่อส่งข้อมูล':'Opening the security check. Please complete the next step to send your registration.';
  });
