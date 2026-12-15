@@ -25,3 +25,5 @@ Homepage video upgraded to original portrait 4K (2160 × 3840), using botan-care
 Pending owner information: add the LINE profile link to all footers; this link has not been supplied yet.
 
 The automatic confirmation includes a public PDF download link chosen by the form’s preferredLanguage field: Thai → assets/guides/skin-secrets-th.pdf, English → assets/guides/skin-secrets-en.pdf. Publish both PDFs with app.js before testing delivery. These are download links, not email attachments.
+
+English signups receive both the English skin guide and Botan Training Guide (assets/guides/botan-training-en.pdf) in the same automatic email. Thai signups receive only the Thai skin guide until a Thai training guide is provided.
