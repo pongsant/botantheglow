@@ -532,3 +532,4 @@ body[data-page=home] .photo-select,body[data-page=home] .photo-index{z-index:2}
 
 /* Preserve the complete waitlist treatment photo at its original proportions. */
 .member-image img{height:auto;object-fit:contain;object-position:center}
+.name-fields{grid-template-columns:1fr}
