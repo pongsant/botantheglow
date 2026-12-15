@@ -529,3 +529,6 @@ body[data-page=home] .photo-select,body[data-page=home] .photo-index{z-index:2}
  .founder-hero>div{padding:65px 7%}
  .founder-hero>.botan-portrait{height:85svh;min-height:0;aspect-ratio:auto;object-position:center 65%}
 }
+
+/* Preserve the complete waitlist treatment photo at its original proportions. */
+.member-image img{height:auto;object-fit:contain;object-position:center}
