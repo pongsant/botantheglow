@@ -10,7 +10,7 @@ python3 -m http.server 3000
 
 Open http://localhost:3000. No build or package installation is needed.
 
-The waitlist posts all eight visitor fields to FormSubmit, which emails botanglow.skin@gmail.com. Subject: “botanbeauty — New waitlist signup”. Reply-To uses the visitor’s email. The form uses the service’s default CAPTCHA and confirmation page, a table email template, and a hidden spam trap. No mail client is needed. A botanbeauty autoresponse thanks the registrant in their selected preferred language and includes the submitted details. It is sent by FormSubmit; this does not configure a custom botanbeauty sender address. Autoresponse requires CAPTCHA to stay enabled and a standard POST (not AJAX). The site shows a security-check handoff message, and FormSubmit redirects successful submissions back to the waitlist page, opening a thank-you dialog with a checkmark and email update message.
+The waitlist posts all five visitor fields (first name, email, service interest, preferred language, and optional referrer) to FormSubmit, which emails botanglow.skin@gmail.com. Subject: “botanbeauty — New waitlist signup”. Reply-To uses the visitor’s email. The form uses the service’s default CAPTCHA and confirmation page, a table email template, and a hidden spam trap. No mail client is needed. A botanbeauty autoresponse thanks the registrant in their selected preferred language and includes the submitted details. It is sent by FormSubmit; this does not configure a custom botanbeauty sender address. Autoresponse requires CAPTCHA to stay enabled and a standard POST (not AJAX). The site shows a security-check handoff message, and FormSubmit redirects successful submissions back to the waitlist page, opening a thank-you dialog with a checkmark and email update message.
 
 Before launch: host the site over HTTP/HTTPS, submit the form once, and click the activation link FormSubmit sends to botanglow.skin@gmail.com. Check Spam if needed. Inbox activation and end-to-end delivery are not yet verified. FormSubmit processes the visitor data; the form discloses this before submission. Documentation: https://formsubmit.co/documentation and https://formsubmit.co/help.
 
@@ -21,3 +21,7 @@ The original live Squarespace website has not been changed. Publish these files 
 The homepage slideshow includes two photos (5 seconds each) and a silent 9-second MP4 trimmed from IMG_0967.MOV. Export verified at approximately 9 seconds with zero audio tracks. Video plays inline, resets on entry, and pauses in background tabs.
 
 Homepage video upgraded to original portrait 4K (2160 × 3840), using botan-care-video-4k.mp4. Export retains the silent nine-second clip.
+
+Pending owner information: add the LINE profile link to all footers; this link has not been supplied yet.
+
+The automatic confirmation includes a public PDF download link chosen by the form’s preferredLanguage field: Thai → assets/guides/skin-secrets-th.pdf, English → assets/guides/skin-secrets-en.pdf. Publish both PDFs with app.js before testing delivery. These are download links, not email attachments.
