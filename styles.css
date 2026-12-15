@@ -519,3 +519,13 @@ body[data-page=home] .photo-select,body[data-page=home] .photo-index{z-index:2}
 .submission-dialog h2{font-size:38px;margin:0 0 16px}
 .submission-dialog p{font-size:14px;line-height:1.8;margin:0 0 28px}
 .submission-dialog .button{min-width:160px;cursor:pointer}
+
+/* Edge-to-edge portrait beside Botan's story. */
+.founder-hero{padding:0;gap:0;grid-template-columns:1fr 1fr;align-items:stretch;min-height:100svh}
+.founder-hero>div{align-self:center;padding:90px 12%}
+.founder-hero>.botan-portrait{display:block;width:100%;height:100%;min-height:100svh;max-height:none;border-radius:0;object-fit:cover;object-position:center 65%;box-shadow:none}
+@media(max-width:700px){
+ .founder-hero{grid-template-columns:1fr;min-height:0}
+ .founder-hero>div{padding:65px 7%}
+ .founder-hero>.botan-portrait{height:85svh;min-height:0;aspect-ratio:auto;object-position:center 65%}
+}
