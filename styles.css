@@ -510,3 +510,12 @@ body[data-page=home] .photo-select,body[data-page=home] .photo-index{z-index:2}
 .wait-form .button{background:linear-gradient(135deg,#ffffffb3,#ffffff40 50%,#ffffff80);border-color:#fff;color:var(--ink);box-shadow:0 8px 25px #322d2614,inset 0 1px 0 #fff,inset 0 -1px 0 #ffffffb3}
 .wait-form .button:hover{background:linear-gradient(135deg,#ffffffeb,#ffffff80);border-color:#fff;box-shadow:0 10px 28px #322d261c,inset 0 1px 0 #fff}
 @media(prefers-reduced-transparency:reduce){.wait-form{background:#f4f3ef}.wait-form input,.wait-form select,.wait-form textarea,.wait-form .button{background:#fff}}
+
+/* Confirmation after FormSubmit redirects a successful registration. */
+.submission-dialog{width:min(460px,calc(100% - 36px));max-height:calc(100svh - 40px);padding:42px 30px 32px;border:1px solid #fff;border-radius:24px;background:var(--paper);color:var(--ink);text-align:center;box-shadow:0 24px 90px #30291f33}
+.submission-dialog::backdrop{background:#29251f70;backdrop-filter:blur(6px)}
+.submission-check{display:grid;place-items:center;width:76px;height:76px;margin:0 auto 23px;border-radius:50%;background:#e5ecdf;color:#546747}
+.submission-check svg{width:48px;height:48px}
+.submission-dialog h2{font-size:38px;margin:0 0 16px}
+.submission-dialog p{font-size:14px;line-height:1.8;margin:0 0 28px}
+.submission-dialog .button{min-width:160px;cursor:pointer}
