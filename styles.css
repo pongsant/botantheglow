@@ -544,3 +544,11 @@ body[data-page=home] .photo-select,body[data-page=home] .photo-index{z-index:2}
 
 /* Keep Botan's head visible when the Pilates slide fills a wide screen. */
 body[data-page=home] .editorial-photo>#feature-photo-second{object-position:center top}
+
+/* A brief, gentle highlight draws attention to the guide email reminder. */
+.submission-email-tip{display:flex;gap:12px;align-items:flex-start;text-align:left;background:#eee5d7;border:1px solid #b99a7370;border-radius:16px;padding:17px;margin:0 0 26px;color:#59452e;animation:email-tip-glow 1.6s ease-in-out 3}
+.submission-email-tip>svg{width:25px;height:25px;flex-shrink:0;margin-top:2px}
+.submission-email-tip strong{display:block;font-size:14px;line-height:1.5;margin-bottom:6px}
+.submission-dialog .submission-email-tip p{font-size:12px;line-height:1.8;color:#594f43;margin:0}
+@keyframes email-tip-glow{0%,100%{box-shadow:0 0 0 0 #b99a7300}50%{box-shadow:0 0 0 5px #b99a7326}}
+@media(prefers-reduced-motion:reduce){.submission-email-tip{animation:none}}

@@ -33,3 +33,5 @@ English signups receive both the English skin guide and Botan Training Guide (as
 Media quality audit: homepage video and skin-care video are native portrait 4K (2160 × 3840). The LED-care photo now uses a 3071 × 4096 export from the larger original; its original aspect ratio is retained. Body video is restored to native 1080 × 1920. Waitlist video is already at its original 720 × 1280. Smaller original photos retain their source resolution; they have not been artificially enlarged. Gold-dress portrait already uses its full 3213 × 5712 original. Video previews now use full-resolution frames where upgraded sources are available.
 
 EmailJS is the only email integration used by the website.
+
+Customer welcome template content must now be `<div style="white-space: pre-line; font-family: Arial, sans-serif; line-height: 1.7;">{{welcome_message}}</div>`. The welcome_message parameter contains the full email including both guide links and signature, so remove the separate URL paragraphs and signature from the EmailJS customer template to avoid duplication. Owner notification template is unchanged.

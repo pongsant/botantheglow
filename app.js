@@ -24,8 +24,36 @@ function waitlistEmailParams(values){
   referredBy:values.referredBy||'Not provided',
   welcome_subject:thai?'ขอบคุณที่ลงชื่อรอค่ะ — รับคู่มือฟรีจากโบตั๋น':'You’re on the list! Your free botanbeauty guides are here',
   welcome_message:thai
-   ?`ขอบคุณคุณ${values.firstName}ที่ลงชื่อรอกับ botanbeauty ค่ะ! โบตั๋นดีใจที่ได้รู้จักคุณ รับคู่มือดูแลผิวและคู่มือออกกำลังกายฉบับภาษาไทยได้จากลิงก์ด้านล่าง โบตั๋นจะแจ้งข่าวเมื่อเปิดให้บริการ พร้อมอัปเดตและรายละเอียดการจองทางอีเมล แล้วพบกันเร็ว ๆ นี้นะคะ!`
-   :`Thank you so much for joining the botanbeauty waitlist, ${values.firstName}! Download your English skin-care and training guides using the two links below. We’ll email you when we launch, with updates and booking details. See you soon!`,
+   ?`ขอบคุณคุณ${values.firstName}ที่ลงชื่อรอกับ botanbeauty ค่ะ! โบตั๋นดีใจที่ได้รู้จักคุณ รับคู่มือดูแลผิวและคู่มือออกกำลังกายฉบับภาษาไทยได้จากลิงก์ด้านล่าง
+
+✨ คู่มือ 5 เคล็ดลับผิวสวยแบบไทย
+https://theglow.me/assets/guides/skin-secrets-th.pdf
+
+💪 คู่มือออกกำลังกายกับโบตั๋น
+https://theglow.me/assets/guides/botan-training-th.pdf
+
+โบตั๋นจะแจ้งข่าวเมื่อเปิดให้บริการ พร้อมอัปเดตและรายละเอียดการจองทางอีเมล แล้วพบกันเร็ว ๆ นี้นะคะ!
+
+ด้วยความใส่ใจ
+โบตั๋น 🤍
+botanbeauty`
+   :`Welcome to the Botan Beauty family,
+
+I'm so happy you're here. As a little thank-you for joining the waitlist, here are your free English guides: my skin-care secrets and my personal training guide.
+
+✨ Skin Secrets Guide
+https://theglow.me/assets/guides/skin-secrets-en.pdf
+
+💪 Botan Training Guide
+https://theglow.me/assets/guides/botan-training-en.pdf
+
+You'll be the first to know when we launch. I'll email you with updates and booking details as soon as they're ready.
+
+Can't wait to glow with you!
+
+With love,
+Botan 🤍
+botanbeauty`,
   skin_guide_url:`https://theglow.me/assets/guides/skin-secrets-${language}.pdf`,
   training_guide_url:`https://theglow.me/assets/guides/botan-training-${language}.pdf`
  };
@@ -45,8 +73,8 @@ function showWaitlistSuccess(){
  const dialog=document.createElement('dialog');
   dialog.className='submission-dialog';
   dialog.setAttribute('aria-labelledby','submission-title');
-  dialog.setAttribute('aria-describedby','submission-description');
-  dialog.innerHTML=`<div class="submission-check" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="m13 24 8 8 15-16" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>${T('Thank you!','ขอบคุณค่ะ!','h2','submission-title').replace('<h2 ','<h2 id="submission-title" ')}${T('You’re on the botanbeauty waitlist! Check your inbox for your free guides and look out for updates from Botan.','ลงชื่อรอกับ botanbeauty เรียบร้อยแล้วค่ะ แวะเช็กอีเมลเพื่อรับคู่มือฟรี แล้วรอฟังข่าวจากโบตั๋นได้เลยนะคะ','p').replace('<p ','<p id="submission-description" ')}<form method="dialog"><button class="button" autofocus>${T('Done','ปิด')}</button></form>`;
+  dialog.setAttribute('aria-describedby','submission-description submission-email-tip');
+  dialog.innerHTML=`<div class="submission-check" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="m13 24 8 8 15-16" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>${T('Thank you!','ขอบคุณค่ะ!','h2','submission-title').replace('<h2 ','<h2 id="submission-title" ')}${T('You’re on the botanbeauty waitlist! Check your inbox for your free guides and look out for updates from Botan.','ลงชื่อรอกับ botanbeauty เรียบร้อยแล้วค่ะ แวะเช็กอีเมลเพื่อรับคู่มือฟรี แล้วรอฟังข่าวจากโบตั๋นได้เลยนะคะ','p').replace('<p ','<p id="submission-description" ')}<aside class="submission-email-tip" id="submission-email-tip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg><div>${T('Can’t find your guides?','ยังไม่เจออีเมลคู่มือใช่ไหมคะ?','strong')}${T('Check your Spam or Junk folder. If our email is there, mark it as “Not spam” so future updates are easier to find.','ลองดูในโฟลเดอร์สแปมหรือจดหมายขยะนะคะ หากพบอีเมลจากโบตั๋น ให้กด “ไม่ใช่สแปม” เพื่อให้รับข่าวครั้งต่อไปได้สะดวกขึ้นค่ะ','p')}</div></aside><form method="dialog"><button class="button" autofocus>${T('Done','ปิด')}</button></form>`;
   document.body.appendChild(dialog);
   setLanguage(lang);
   dialog.showModal();
