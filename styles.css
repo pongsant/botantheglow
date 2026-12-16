@@ -552,3 +552,12 @@ body[data-page=home] .editorial-photo>#feature-photo-second{object-position:cent
 .submission-dialog .submission-email-tip p{font-size:12px;line-height:1.8;color:#594f43;margin:0}
 @keyframes email-tip-glow{0%,100%{box-shadow:0 0 0 0 #b99a7300}50%{box-shadow:0 0 0 5px #b99a7326}}
 @media(prefers-reduced-motion:reduce){.submission-email-tip{animation:none}}
+
+/* Give the Pilates portrait room below the two-row mobile navigation. */
+@media(max-width:700px){
+ body[data-page=home] .editorial-photo>#feature-photo-second{top:clamp(85px,13svh,110px);object-position:center top}
+}
+
+/* Make the post-signup email reminder easy to spot. */
+.submission-email-tip{background:#fff0ed;border-color:#c9685c80;color:#a12d28}
+.submission-dialog .submission-email-tip p{color:#8b332e}
