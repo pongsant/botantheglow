@@ -541,3 +541,6 @@ body[data-page=home] .photo-select,body[data-page=home] .photo-index{z-index:2}
  .philosophy-spread>.prose{grid-row:1}
  .philosophy-spread>.story-photo{grid-row:2}
 }
+
+/* Keep Botan's head visible when the Pilates slide fills a wide screen. */
+body[data-page=home] .editorial-photo>#feature-photo-second{object-position:center top}
